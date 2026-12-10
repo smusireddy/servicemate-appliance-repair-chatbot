@@ -121,7 +121,7 @@ The project uses SQLite as the backend database. Before running the application 
 Run the database initialization script:
 
 ```bash
-python database/init_db.py
+python database/seed_data.py
 ```
 
 This creates the following tables:
@@ -131,13 +131,6 @@ This creates the following tables:
 - `g116_spra_visits`
 - `g116_spra_memory`
 
-### Load Sample Data
-
-Run:
-
-```bash
-python database/load_sample_data.py
-```
 
 The script inserts sample customers and appliances required for testing the application.
 
