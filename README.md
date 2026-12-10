@@ -74,41 +74,6 @@ Response Generation
 The project demonstrates how modern AI agents can combine reasoning, memory, and external tools to perform real-world customer service tasks while maintaining reliability, explainability, and user control.
 
 
-# **Installation Commands**
-
-**Create virtual environment**
-
-python -m venv venv
-
-**Activate virtual environment (Windows)**
-
-venv\Scripts\activate
-
-**Upgrade pip**
-
-python -m pip install --upgrade pip
-
-**Install dependencies**
-
-pip install -r requirements.txt
-
-# **Ollama Setup**
-
-**Install Ollama**
-
-https://ollama.com/download
-
-**Pull models**
-
-ollama pull llama3.2:3b
-
-ollama pull gemma2:2b
-
-**Verify**
-
-ollama list
-
-
 # Quick Start
 
 ## Install Dependencies
@@ -125,10 +90,14 @@ pip install -r requirements.txt
 
 ## Install Ollama Models
 
+https://ollama.com/download
+
 ```bash
 ollama pull llama3.2:3b
 
 ollama pull gemma2:2b
+
+ollama list
 ```
 
 ## Launch Streamlit UI
