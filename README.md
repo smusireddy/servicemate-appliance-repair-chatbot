@@ -111,3 +111,94 @@ python -m streamlit run streamlit_app.py
 ```bash
 python llms/model_comparison.py
 ```
+
+## Database Initialization
+
+The project uses SQLite as the backend database. Before running the application for the first time, initialize the database and load the sample data.
+
+### Create Database Tables
+
+Run the database initialization script:
+
+```bash
+python database/init_db.py
+```
+
+This creates the following tables:
+
+- `g116_spra_customers`
+- `g116_spra_appliances`
+- `g116_spra_visits`
+- `g116_spra_memory`
+
+### Load Sample Data
+
+Run:
+
+```bash
+python database/load_sample_data.py
+```
+
+The script inserts sample customers and appliances required for testing the application.
+
+### Verify Database Setup
+
+Launch the Streamlit application:
+
+```bash
+python -m streamlit run streamlit_app.py
+```
+
+The Customer dropdown should display:
+
+- C001 - Alice Johnson
+- C002 - Bob Smith
+- C004 - John Smith
+- C005 - Bob Smith
+
+### Sample Appliance IDs
+
+For testing warranty checks and technician bookings:
+
+| Appliance ID | Customer |
+|-------------|----------|
+| A101 | Alice Johnson |
+| A102 | Alice Johnson |
+| A103 | Bob Smith |
+| A104 | Bob Smith |
+| A105 | Customer C003 |
+| A106 | Customer C003 |
+| A107 | John Smith |
+| A108 | John Smith |
+
+### Example Test Requests
+
+```text
+Check warranty on A101
+
+Book service for A101 on 2026-12-20
+
+Show bookings
+
+Cancel visit <visit_id>
+
+Remember contact SMS
+
+Show preferred contact
+
+What do you remember about me
+
+Show recent requests
+
+Memory stats
+
+Token budget
+```
+
+Expected behavior:
+
+- Warranty status is retrieved from appliance records.
+- Service visits require confirmation before booking.
+- Cancellations require confirmation before execution.
+- Customer preferences are stored in long-term memory.
+- Conversation context is maintained using short-term memory.
