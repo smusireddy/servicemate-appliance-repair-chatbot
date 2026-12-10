@@ -1,723 +1,293 @@
-{"project": "g116_spra", "timestamp": "2026-12-09T23:24:35.718576", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-09T23:24:35.740540", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-09T23:24:52.239804", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A10111"}}
-{"project": "g116_spra", "timestamp": "2026-12-09T23:24:52.255539", "event_type": "tool_failure", "details": {"tool": "check_warranty", "error": "Appliance not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T00:59:55.819483", "event_type": "agent_request", "details": {"request": "Check warranty for my appliance"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T00:59:55.824906", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T00:59:55.830401", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T00:59:55.835618", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T00:59:55.861985", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T00:59:55.888866", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:01:00.723411", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:01:00.728950", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:01:00.733032", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:01:00.752200", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:01:00.756322", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:01:00.760073", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:05:37.611290", "event_type": "action_rejected", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:06.365224", "event_type": "agent_request", "details": {"request": "Cancel my visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:06.370626", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:06.375341", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "4a16f578"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:06.398188", "event_type": "tool_success", "details": {"tool": "get_visit_details", "visit_id": "4a16f578"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:06.402412", "event_type": "agent_response", "details": {"response": "Visit 4a16f578 is scheduled for 2026-12-20.\n\nAre you sure you want to cancel it?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:45.947415", "event_type": "agent_request", "details": {"request": "Cancel my visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:45.966592", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:45.970268", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "4a16f578"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:45.986464", "event_type": "tool_success", "details": {"tool": "get_visit_details", "visit_id": "4a16f578"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:45.991766", "event_type": "agent_response", "details": {"response": "Visit 4a16f578 is scheduled for 2026-12-20.\n\nAre you sure you want to cancel it?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:46.018391", "event_type": "tool_call", "details": {"tool": "cancel_visit", "visit_id": "4a16f578"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:46.038300", "event_type": "tool_failure", "details": {"tool": "cancel_visit", "visit_id": "4a16f578", "reason": "Already cancelled"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:06:46.043021", "event_type": "confirmation_executed", "details": {"action": "cancel_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:19:41.398661", "event_type": "state_load_failure", "details": {"error": "Expecting value: line 1 column 1 (char 0)"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:19:41.408213", "event_type": "agent_request", "details": {"request": "Cancel my visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:19:41.413937", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:19:41.419415", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:19:41.450907", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "visit_id": "V001", "reason": "Visit not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:22:29.360650", "event_type": "state_load_failure", "details": {"error": "Expecting value: line 1 column 1 (char 0)"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:23:19.778859", "event_type": "state_load_failure", "details": {"error": "Expecting value: line 1 column 1 (char 0)"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:23:19.805517", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:23:19.823701", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:23:19.830417", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:23:19.846346", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:23:19.851244", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:23:19.871735", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:23:19.880170", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:08.607681", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:08.612832", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:08.674734", "event_type": "tool_success", "details": {"tool": "book_visit", "visit_id": "5c4238d2", "status": "Scheduled"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:08.678084", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:08.697010", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:29.789710", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:29.805092", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:29.814106", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:29.820148", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:29.837323", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:29.841335", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:29.884105", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:24:29.890753", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:27:46.193165", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:27:46.201297", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-13-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:27:46.309580", "event_type": "tool_success", "details": {"tool": "book_visit", "visit_id": "5806b5ea", "status": "Scheduled"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:27:46.317814", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:27:46.335288", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:30:46.709864", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:30:46.727355", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:30:46.748480", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:30:46.757724", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:30:46.769803", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:30:46.774390", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:30:46.797056", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:30:46.803299", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:01.146997", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:01.150109", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-13-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:01.197398", "event_type": "validation_failure", "details": {"field": "visit_date", "value": "2026-13-20", "reason": "Invalid date format. Use YYYY-MM-DD."}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:01.200515", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:01.211497", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:52.874968", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:52.880609", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:52.884311", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:52.889397", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:53.018444", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:53.033076", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:53.085610", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:53.089555", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:53.148427", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-11-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:53.259395", "event_type": "validation_failure", "details": {"field": "visit_date", "value": "2026-11-20", "reason": "Past dates are not allowed."}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:53.263536", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:31:53.275773", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.654795", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.660531", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.665038", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.669596", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.684525", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.688726", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.715922", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.720130", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.735015", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.932469", "event_type": "tool_success", "details": {"tool": "book_visit", "visit_id": "a4aec0bc", "status": "Scheduled"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.936457", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:37.966042", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.256139", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.261202", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.265727", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.270450", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.294852", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.309018", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.384516", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.388283", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.402715", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.549872", "event_type": "tool_success", "details": {"tool": "book_visit", "visit_id": "92cf0e31", "status": "Scheduled"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.553477", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:32:45.568212", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.515300", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.524753", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.534069", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.538670", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.574613", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.578954", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.865538", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.869149", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.878055", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.982066", "event_type": "tool_call", "details": {"tool": "check_existing_booking", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.993699", "event_type": "tool_success", "details": {"tool": "check_existing_booking", "booking_exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:40.998637", "event_type": "validation_failure", "details": {"tool": "book_visit", "reason": "Duplicate booking", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:41.003045", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:34:41.026756", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.122317", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.126305", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.130479", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.133906", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.147391", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.151791", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.179058", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.183384", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.199266", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.235707", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.251669", "event_type": "tool_success", "details": {"tool": "appliance_exists", "appliance_id": "A101", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.336501", "event_type": "tool_call", "details": {"tool": "check_existing_booking", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.348189", "event_type": "tool_success", "details": {"tool": "check_existing_booking", "booking_exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.352697", "event_type": "validation_failure", "details": {"tool": "book_visit", "reason": "Duplicate booking", "appliance_id": "A101", "visit_date": "2026-12-20"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.356910", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:44:57.370385", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:10.968014", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:10.973784", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:10.979557", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.032477", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A1011"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.141968", "event_type": "tool_failure", "details": {"tool": "check_warranty", "error": "Appliance not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.251051", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Appliance not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.421742", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.427021", "event_type": "agent_response", "details": {"response": "Appliance not found\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.438375", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C0011", "appliance_id": "A1011", "visit_date": "2026-12-210"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.449848", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C0011", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.470211", "event_type": "tool_success", "details": {"tool": "appliance_exists", "appliance_id": "A1011", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.604146", "event_type": "validation_failure", "details": {"tool": "book_visit", "errors": ["Customer not found.", "Appliance not found.", "Invalid date format. Use YYYY-MM-DD."]}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.611504", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:45:11.689284", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.860582", "event_type": "agent_request", "details": {"request": "Check warranty and book technician"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.865922", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.870051", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A1011"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.884005", "event_type": "tool_failure", "details": {"tool": "check_warranty", "error": "Appliance not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.888612", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Appliance not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.904668", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.908859", "event_type": "agent_response", "details": {"response": "Appliance not found\n\nWould you like me to confirm the technician booking?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.915881", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C0011", "appliance_id": "A1011", "visit_date": "2026-12-210"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.934116", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C0011", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:14.951368", "event_type": "tool_success", "details": {"tool": "appliance_exists", "appliance_id": "A1011", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:15.031442", "event_type": "validation_failure", "details": {"tool": "book_visit", "errors": ["Customer not found.", "Appliance not found.", "Invalid date format. Use YYYY-MM-DD."]}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:15.035464", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T01:53:15.062224", "event_type": "state_saved", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:04:57.574067", "event_type": "memory_write", "details": {"customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:04:57.588505", "event_type": "memory_read", "details": {"customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:04:57.688950", "event_type": "memory_update", "details": {"customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:04:57.768037", "event_type": "memory_delete", "details": {"customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.114879", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.133734", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.191148", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.198677", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.211497", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.222466", "event_type": "memory_read", "details": {"customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.228881", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.242048", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.335420", "event_type": "memory_update", "details": {"customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:13:21.428033", "event_type": "memory_delete", "details": {"customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.315023", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.332805", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.383159", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.393605", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C00111", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.408277", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.413208", "event_type": "memory_validation_failure", "details": {"tool": "retrieve_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.417694", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C00111", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.427044", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.431595", "event_type": "memory_validation_failure", "details": {"tool": "update_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.450000", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C00111"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.468963", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.479584", "event_type": "memory_validation_failure", "details": {"tool": "get_customer_memories", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.485031", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C00111", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.528842", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:45:57.540783", "event_type": "memory_validation_failure", "details": {"tool": "forget_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:21.983570", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.004414", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.062932", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.068344", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.077894", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.088515", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.094503", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C00111", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.104634", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.109372", "event_type": "memory_validation_failure", "details": {"tool": "update_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.113960", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C00111"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.123622", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.128072", "event_type": "memory_validation_failure", "details": {"tool": "get_customer_memories", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.131996", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.143369", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:22.205188", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 2}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:53.867119", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:53.888035", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:53.999272", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.005865", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.025359", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.038068", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.098545", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C00111", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.110020", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.115183", "event_type": "memory_validation_failure", "details": {"tool": "update_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.120881", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C00111"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.133317", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.137883", "event_type": "memory_validation_failure", "details": {"tool": "get_customer_memories", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.154983", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.182936", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:46:54.251480", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.084701", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.102193", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.159049", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.165873", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.178766", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.190737", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.201045", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C00111", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.215629", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.221973", "event_type": "memory_validation_failure", "details": {"tool": "update_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.234950", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.261997", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.280665", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.294734", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:47:22.348752", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.369615", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.383750", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.474223", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.481366", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.491014", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.502404", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.512622", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C00111", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.527278", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.539517", "event_type": "memory_validation_failure", "details": {"tool": "update_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.580382", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.605512", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.709322", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.719995", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.793917", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:49:35.798078", "event_type": "memory_delete_failure", "details": {"tool": "forget_fact", "error": "can only concatenate str (not \"int\") to str"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:46.755443", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:46.776125", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:46.848195", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:46.901400", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:46.944929", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:46.961142", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:46.996075", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C00111", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:47.019416", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:47.025675", "event_type": "memory_validation_failure", "details": {"tool": "update_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:47.034442", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:47.052370", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:47.169059", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:47.178977", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:50:47.421074", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.768084", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C0011", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.780775", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C0011", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.785908", "event_type": "memory_validation_failure", "details": {"tool": "remember_fact", "customer_id": "C0011", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.790612", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.802699", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.819362", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C00111", "memory_key": "preferred_contact", "memory_value": "Email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.831794", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C00111", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.839961", "event_type": "memory_validation_failure", "details": {"tool": "update_fact", "customer_id": "C00111", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.847268", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.863864", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.881676", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T02:51:04.902256", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.803060", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.805930", "event_type": "agent_request", "details": {"request": "remember"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.808478", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.819256", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.865490", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.870642", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.874624", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.885190", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.895314", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.902181", "event_type": "agent_request", "details": {"request": "forget"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.906754", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.924817", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.982883", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.989529", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:10.993182", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:01:11.004528", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.582941", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.591209", "event_type": "agent_request", "details": {"request": "Remember my preferred contact method is SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.598622", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.622782", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.645868", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.658549", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.678461", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.694178", "event_type": "agent_request", "details": {"request": "forget"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.698252", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.716416", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.750824", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.757652", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:07:06.768030", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.731630", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.737060", "event_type": "agent_request", "details": {"request": "Remember contact SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.741248", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.756676", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.885442", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.894066", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.899259", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.907808", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.918372", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.927115", "event_type": "agent_request", "details": {"request": "forget"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.934966", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.943738", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:32.996484", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:33.002455", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:33.006490", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:09:33.016380", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.726993", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.732520", "event_type": "agent_request", "details": {"request": "Remember contact SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.738675", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.757628", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.821793", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.829247", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.835213", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.851712", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.865340", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.871625", "event_type": "agent_request", "details": {"request": "preferred"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.882419", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.886772", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.897396", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:10:13.909632", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.597180", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.603010", "event_type": "agent_request", "details": {"request": "Remember contact SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.612484", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.633621", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.647782", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.677358", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.696804", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.702013", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.713108", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.801909", "event_type": "memory_update", "details": {"tool": "update_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.810448", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.814961", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.836607", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.852209", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.865049", "event_type": "agent_request", "details": {"request": "preferred"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.879212", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.886430", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.905141", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:13:39.917744", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.366888", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.377148", "event_type": "agent_request", "details": {"request": "Remember contact SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.383676", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.399471", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.405406", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.424284", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.440828", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.451970", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.467151", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.552346", "event_type": "memory_update", "details": {"tool": "update_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.561040", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.565383", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.585599", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.607987", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.620860", "event_type": "agent_request", "details": {"request": "forget"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.626726", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.641133", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.712747", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.726356", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.737107", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:14:09.750250", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:31.869400", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:31.883750", "event_type": "agent_request", "details": {"request": "Remember contact email"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:31.887683", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "EMAIL"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:31.902460", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:31.907988", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:31.927184", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:32.005995", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "EMAIL"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:32.012313", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:32.017339", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:32.029902", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:32.044072", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.600980", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.605874", "event_type": "agent_request", "details": {"request": "Remember contact sms"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.609991", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.623898", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.629481", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.649701", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.667446", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.678198", "event_type": "memory_call", "details": {"tool": "update_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.689845", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.745584", "event_type": "memory_update", "details": {"tool": "update_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_value": "SMS", "memory_update": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.753480", "event_type": "agent_request", "details": {"request": "preferred contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.757232", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.768138", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:15:44.796574", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.713688", "event_type": "short_term_memory_add", "details": {"current_size": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.719138", "event_type": "short_term_memory_add", "details": {"current_size": 2}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.724705", "event_type": "short_term_memory_add", "details": {"current_size": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.728666", "event_type": "short_term_memory_add", "details": {"current_size": 4}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.732820", "event_type": "short_term_memory_add", "details": {"current_size": 5}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.737879", "event_type": "short_term_memory_eviction", "details": {"forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.742089", "event_type": "short_term_memory_add", "details": {"current_size": 5}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.746543", "event_type": "short_term_memory_eviction", "details": {"forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:24:26.751004", "event_type": "short_term_memory_add", "details": {"current_size": 5}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.448808", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.454011", "event_type": "short_term_memory_add", "details": {"current_size": 1}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.458240", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.462464", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.469182", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.473182", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.487053", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.491218", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.497459", "event_type": "short_term_memory_add", "details": {"current_size": 2}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.504499", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.507918", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.512672", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.516447", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.539291", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.548238", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.556706", "event_type": "short_term_memory_add", "details": {"current_size": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.580396", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.584295", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.589755", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.593804", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.608647", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.612571", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.620087", "event_type": "short_term_memory_add", "details": {"current_size": 4}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.627525", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.630736", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.633646", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.680478", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.691186", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.697310", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.725777", "event_type": "short_term_memory_add", "details": {"current_size": 5}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.761872", "event_type": "agent_request", "details": {"request": "Cancel visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.775190", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.784187", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.796395", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "visit_id": "V001", "reason": "Visit not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.820412", "event_type": "short_term_memory_eviction", "details": {"forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.824788", "event_type": "short_term_memory_add", "details": {"current_size": 5}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:29:32.828218", "event_type": "agent_request", "details": {"request": "Show short memory"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:44:16.992170", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:44:16.998906", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:44:17.003436", "event_type": "agent_request", "details": {"request": "token budget"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:44:35.114591", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:44:35.122941", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:44:35.128482", "event_type": "agent_request", "details": {"request": "memory stats"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.293853", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.302718", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.306735", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.309903", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.314778", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.318900", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.337297", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.342398", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.348692", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 6}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.354542", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.360314", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.366099", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.371209", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.411491", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.415782", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.421428", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 9}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.425722", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.431026", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.437263", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.441228", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.457874", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.462080", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.468698", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 12}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.472878", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.476735", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.480546", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.494200", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.512084", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.516849", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.715188", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 15}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.719069", "event_type": "agent_request", "details": {"request": "Cancel visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.721889", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.725926", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.748979", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "visit_id": "V001", "reason": "Visit not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.885868", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.933017", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.966046", "event_type": "agent_request", "details": {"request": "Show short memory"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.976920", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.981428", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:47:22.985064", "event_type": "agent_request", "details": {"request": "memory stats"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.561729", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.566659", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.577194", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.583015", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.591770", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.596892", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.611366", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.617252", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.625741", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 6}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.632269", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.647013", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.651738", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.657480", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.676311", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.680058", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.701747", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 9}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.706604", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.713092", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.721564", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.736441", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.747873", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.752094", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.757912", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 12}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.762557", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.769532", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.779951", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.785358", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.805567", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.840845", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.846009", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 15}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.849378", "event_type": "agent_request", "details": {"request": "Cancel visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.854417", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.867565", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.879127", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "visit_id": "V001", "reason": "Visit not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.888904", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.893597", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.900550", "event_type": "agent_request", "details": {"request": "Show short memory"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.908459", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.912789", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.916926", "event_type": "agent_request", "details": {"request": "memory stats"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.922267", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.938566", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:50:37.944512", "event_type": "agent_request", "details": {"request": "token budget"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.526416", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.531502", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.536844", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.542001", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.547155", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.550988", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.563952", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.568005", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.683048", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 6}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.692885", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.696604", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.699894", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.703708", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.712677", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.716152", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.800665", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 9}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.806929", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.810511", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.813861", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.817684", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.828928", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.842354", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.846972", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 12}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.850222", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.853497", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.857384", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.861002", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.870998", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.877950", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.884301", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 15}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.892871", "event_type": "agent_request", "details": {"request": "Cancel visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.897078", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.901167", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.911460", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "visit_id": "V001", "reason": "Visit not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.928596", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.932922", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.954377", "event_type": "agent_request", "details": {"request": "Show short memory"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.972976", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.979994", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.984454", "event_type": "agent_request", "details": {"request": "memory stats"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.991681", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:51.998276", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 20}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:52.004534", "event_type": "agent_request", "details": {"request": "What do you remember about me?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:52.008383", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": null}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:52.029969", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": null, "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:51:52.034891", "event_type": "memory_validation_failure", "details": {"tool": "get_customer_memories", "customer_id": null, "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.241014", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.248570", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.253741", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.257585", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.261434", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.265096", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.277939", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.282801", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.288172", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 6}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.291376", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.294056", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.301929", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.305805", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.314623", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.318957", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.323884", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 9}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.328006", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.334153", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.338154", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.342145", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.358811", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.364094", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.370327", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 12}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.374631", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.383481", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.387663", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.391020", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.402992", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.407529", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.417110", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 15}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.420867", "event_type": "agent_request", "details": {"request": "Cancel visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.424034", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.427872", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.442186", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "visit_id": "V001", "reason": "Visit not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.453156", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.457852", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.462024", "event_type": "agent_request", "details": {"request": "Show short memory"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.470396", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.484600", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.490299", "event_type": "agent_request", "details": {"request": "memory stats"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.503347", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.508183", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 20}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.514717", "event_type": "agent_request", "details": {"request": "What do you remember about me?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.520421", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:21.535515", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.809205", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.813133", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.821833", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.830131", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.838000", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.847373", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.866584", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.874761", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.883044", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 6}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.888065", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.892428", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.897347", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.907110", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.920535", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.925748", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.931587", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 9}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.938280", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.942879", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.947620", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.951070", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.961447", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.969674", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.977591", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 12}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.983771", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.989209", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.994129", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:32.999276", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.014896", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.020274", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.029274", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 15}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.040581", "event_type": "agent_request", "details": {"request": "Cancel visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.044073", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.067527", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.133145", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "visit_id": "V001", "reason": "Visit not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.176484", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.190590", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.202466", "event_type": "agent_request", "details": {"request": "Show short memory"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.225914", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.264340", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.276411", "event_type": "agent_request", "details": {"request": "memory stats"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.308581", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.318650", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 20}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.324317", "event_type": "agent_request", "details": {"request": "What do you remember about me?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.330189", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.352514", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "V001", "exists": false}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:33.363885", "event_type": "memory_validation_failure", "details": {"tool": "get_customer_memories", "customer_id": "V001", "reason": "Customer not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.311270", "event_type": "state_loaded", "details": {}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.316389", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.320656", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.325157", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.330583", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.335381", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.350138", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.354876", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.359718", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 6}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.368745", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.374369", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.378269", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.383594", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.403675", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.409884", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.417515", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 9}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.422463", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.427946", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.432530", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.436064", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.445684", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.450852", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.464705", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 12}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.469905", "event_type": "agent_request", "details": {"request": "Check warranty"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.476407", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.481453", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.485858", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.498484", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.503920", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.512065", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 15}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.517383", "event_type": "agent_request", "details": {"request": "Cancel visit"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.522742", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.527842", "event_type": "tool_call", "details": {"tool": "get_visit_details", "visit_id": "V001"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.543063", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "visit_id": "V001", "reason": "Visit not found"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.552688", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.557164", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.561620", "event_type": "agent_request", "details": {"request": "Show short memory"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.575584", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.579821", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 16}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.585832", "event_type": "agent_request", "details": {"request": "memory stats"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.609345", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.643037", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 20}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.659968", "event_type": "agent_request", "details": {"request": "What do you remember about me?"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.783984", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C002"}}
-{"project": "g116_spra", "timestamp": "2026-12-10T03:52:56.801599", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C002", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:41:16.694288", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:41:27.045599", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:41:35.024330", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:41:35.029872", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:41:35.035127", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.350394", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 14}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.355506", "event_type": "agent_request", "details": {"request": "Check Warranty on A101 and book on 2026-12-13"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.361049", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.365357", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.373940", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.377876", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.395911", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.400506", "event_type": "agent_response", "details": {"response": "Warranty expires on 2027-06-30\n\nWould you like me to confirm the technician booking?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:23.404413", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 35}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:25.965580", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A101", "visit_date": "2026-12-13"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:25.978417", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:25.988976", "event_type": "tool_success", "details": {"tool": "appliance_exists", "appliance_id": "A101", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:26.050103", "event_type": "tool_call", "details": {"tool": "check_existing_booking", "appliance_id": "A101", "visit_date": "2026-12-13"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:26.060910", "event_type": "tool_success", "details": {"tool": "check_existing_booking", "booking_exists": false}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:26.064988", "event_type": "validation_success", "details": {"field": "visit_date", "value": "2026-12-13"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:26.105426", "event_type": "tool_success", "details": {"tool": "book_visit", "appliance_id": "A101", "status": "Scheduled"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:26.109445", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:26.118734", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:31.390158", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 46}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:31.395400", "event_type": "agent_request", "details": {"request": "Check Warranty on A101 and book on 2026-12-13"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:31.399684", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:31.402538", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:31.409106", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:42:31.411187", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:43:25.375730", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:43:55.340298", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 11}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:43:55.345974", "event_type": "agent_request", "details": {"request": "Check Warranty for A101 and Book on 2024-12-14"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:43:55.352603", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:43:55.356630", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:43:55.365967", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:43:55.369831", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:04.119778", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 14}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:04.124363", "event_type": "agent_request", "details": {"request": "Show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:04.130756", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.397147", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 25}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.402274", "event_type": "agent_request", "details": {"request": "Check Warranty for A102 and Book on 2024-12-14"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.407780", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.416372", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A102"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.426018", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A102"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.428909", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2024-05-10"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.446570", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.451371", "event_type": "agent_response", "details": {"response": "Warranty expires on 2024-05-10\n\nWould you like me to confirm the technician booking?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:21.456140", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 46}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:23.983550", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A102", "visit_date": "2024-12-14"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:23.995081", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:24.007226", "event_type": "tool_success", "details": {"tool": "appliance_exists", "appliance_id": "A102", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:24.063031", "event_type": "validation_failure", "details": {"tool": "book_visit", "errors": ["Past dates are not allowed."]}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:24.067436", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:24.077055", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.696716", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 57}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.707589", "event_type": "agent_request", "details": {"request": "Check Warranty for A102 and Book on 2026-12-14"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.714000", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.719045", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A102"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.729357", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A102"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.736192", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2024-05-10"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.754714", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.758752", "event_type": "agent_response", "details": {"response": "Warranty expires on 2024-05-10\n\nWould you like me to confirm the technician booking?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.762614", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:34.765468", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 67}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.675536", "event_type": "tool_call", "details": {"tool": "book_visit", "customer_id": "C001", "appliance_id": "A102", "visit_date": "2026-12-14"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.685521", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.694397", "event_type": "tool_success", "details": {"tool": "appliance_exists", "appliance_id": "A102", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.702954", "event_type": "tool_call", "details": {"tool": "check_existing_booking", "appliance_id": "A102", "visit_date": "2026-12-14"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.714831", "event_type": "tool_success", "details": {"tool": "check_existing_booking", "booking_exists": false}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.719101", "event_type": "validation_success", "details": {"field": "visit_date", "value": "2026-12-14"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.775488", "event_type": "tool_success", "details": {"tool": "book_visit", "appliance_id": "A102", "status": "Scheduled"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.780227", "event_type": "confirmation_executed", "details": {"action": "book_visit"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:36.792522", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:41.492268", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:41.497261", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 67}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:41.502002", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:44:41.506332", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:45:34.587900", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:45:44.621604", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:45:44.628415", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:45:44.633900", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:14.222374", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:22.329386", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:22.334637", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:22.340408", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:22.349427", "event_type": "tool_failure", "details": {"tool": "get_future_booking", "error": "near \"AND\": syntax error"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:33.520658", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:38.612275", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:38.617123", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:38.622223", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:46:38.626976", "event_type": "tool_failure", "details": {"tool": "get_future_booking", "error": "near \"AND\": syntax error"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:56:24.579302", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:56:31.400215", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:56:43.752773", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:56:43.759649", "event_type": "agent_request", "details": {"request": "Show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:56:43.767380", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:56:43.781211", "event_type": "tool_failure", "details": {"tool": "get_future_booking", "error": "name 'bookings' is not defined"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:57:22.789542", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:57:41.039146", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:57:41.045318", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:57:41.053018", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:57:41.070312", "event_type": "tool_failure", "details": {"tool": "get_future_booking", "error": "cannot access local variable 'response' where it is not associated with a value"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:58:37.524603", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:58:45.951020", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:58:45.956931", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:58:45.963082", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T05:58:45.975017", "event_type": "tool_failure", "details": {"tool": "get_future_booking", "error": "cannot access local variable 'response' where it is not associated with a value"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:00.965393", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:09.610289", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:09.617252", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:09.624617", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:22.568646", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 8}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:22.577430", "event_type": "agent_request", "details": {"request": "Cancel booking for A102"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:22.582141", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:22.587132", "event_type": "tool_call", "details": {"tool": "get_visit_details", "appliance_id": "A102"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:22.600442", "event_type": "tool_success", "details": {"tool": "get_visit_details", "appliance_id": "A102"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:22.612438", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:22.617475", "event_type": "agent_response", "details": {"response": "Visit for A102 is scheduled for 2026-12-14.\n\nAre you sure you want to cancel it?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:22.622264", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 28}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:24.935783", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 29}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:24.948905", "event_type": "agent_request", "details": {"request": "yes"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.569162", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 36}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.573966", "event_type": "agent_request", "details": {"request": "Check Warranty for product A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.579494", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.588384", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.591517", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.603831", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.608091", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.615080", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:00:41.622054", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 40}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:01.663525", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:01.668412", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 47}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:01.670892", "event_type": "agent_request", "details": {"request": "Check Warranty for product A101 and book 2027-12-12"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:01.673661", "event_type": "react_thought", "details": {"thought": "Need warranty status before booking"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:01.677724", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:01.690104", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:01.694444", "event_type": "react_observation", "details": {"tool": "check_warranty", "result": "Warranty expires on 2027-06-30"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.662973", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "assistant"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.668543", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 31}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.672605", "event_type": "agent_request", "details": {"request": "Cancel booking A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.677196", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.681107", "event_type": "tool_call", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.694408", "event_type": "tool_success", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.704956", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.709941", "event_type": "agent_response", "details": {"response": "Visit for A101 is scheduled for 2026-12-13.\n\nAre you sure you want to cancel it?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.713528", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:27.717703", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 50}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:34.875059", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "user"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:34.880046", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 44}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:01:34.884591", "event_type": "agent_request", "details": {"request": "yes"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:31.763958", "event_type": "short_term_memory_eviction", "details": {"reason": "window_limit", "forgotten_role": "assistant"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:31.769078", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 38}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:31.774679", "event_type": "agent_request", "details": {"request": ""}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:37.812572", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:43.548451", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 1}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:43.554204", "event_type": "agent_request", "details": {"request": ""}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:49.625494", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 3}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:49.632980", "event_type": "agent_request", "details": {"request": "Cancel A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:49.637826", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:49.641262", "event_type": "tool_call", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:49.658766", "event_type": "tool_success", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:49.674548", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:49.681631", "event_type": "agent_response", "details": {"response": "Visit for A101 is scheduled for 2026-12-13.\n\nAre you sure you want to cancel it?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:49.685567", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 23}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:52.093631", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 24}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:06:52.097394", "event_type": "agent_request", "details": {"request": "yes"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:10:25.460774", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:10:37.465461", "event_type": "agent_failure", "details": {"error": "cannot access local variable 'request' where it is not associated with a value"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:34.183286", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:49.792817", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 2}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:49.799787", "event_type": "agent_request", "details": {"request": "Cancel A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:49.805510", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:49.809609", "event_type": "tool_call", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:49.820353", "event_type": "tool_success", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:49.834164", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:49.840354", "event_type": "agent_response", "details": {"response": "Visit for A101 is scheduled for 2026-12-13.\n\nAre you sure you want to cancel it?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:49.845027", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 22}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:11:51.783792", "event_type": "agent_failure", "details": {"error": "cannot access local variable 'pending_action' where it is not associated with a value"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:29.677506", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:39.024815", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 2}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:39.029899", "event_type": "agent_request", "details": {"request": "Cancel A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:39.035034", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:39.038801", "event_type": "tool_call", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:39.046252", "event_type": "tool_success", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:39.056864", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:39.062052", "event_type": "agent_response", "details": {"response": "Visit for A101 is scheduled for 2026-12-13.\n\nAre you sure you want to cancel it?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:39.066214", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 22}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:14:42.300955", "event_type": "agent_failure", "details": {"error": "cannot access local variable 'pending_action' where it is not associated with a value"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:09.635902", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:19.907309", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 2}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:19.912146", "event_type": "agent_request", "details": {"request": "Cancel A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:19.917376", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:19.919852", "event_type": "tool_call", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:19.928231", "event_type": "tool_success", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:19.938956", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:19.944266", "event_type": "agent_response", "details": {"response": "Visit for A101 is scheduled for 2026-12-13.\n\nAre you sure you want to cancel it?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:19.948266", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 22}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:22.888375", "event_type": "tool_call", "details": {"tool": "cancel_visit", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:22.936986", "event_type": "tool_success", "details": {"tool": "cancel_visit", "appliance_id": "A101", "status": "Cancelled"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:22.941336", "event_type": "confirmation_executed", "details": {"action": "cancel_visit"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:22.954501", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:28.617059", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 25}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:28.622293", "event_type": "agent_request", "details": {"request": "Show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:16:28.626317", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:22:13.399068", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:27:49.910245", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:01.013361", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 7}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:01.018257", "event_type": "agent_request", "details": {"request": "what do you remember about me"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:01.024082", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:01.038727", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:27.227369", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 14}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:27.232300", "event_type": "agent_request", "details": {"request": "Remember that I prefer Email"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:27.235846", "event_type": "memory_call", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:27.245850", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:27.250997", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:27.262615", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:27.354876", "event_type": "memory_write", "details": {"tool": "remember_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:31.064789", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 21}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:31.068993", "event_type": "agent_request", "details": {"request": "what do you remember about me"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:31.071532", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:28:31.078240", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:06.869925", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 27}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:06.876299", "event_type": "agent_request", "details": {"request": "remove preferred contact"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:06.880807", "event_type": "memory_call", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:06.891741", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:06.905051", "event_type": "memory_read", "details": {"tool": "retrieve_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:22.747110", "event_type": "short_term_memory_add", "details": {"current_size": 5, "estimated_tokens": 34}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:22.751731", "event_type": "agent_request", "details": {"request": "what do you remember about me"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:22.755826", "event_type": "memory_call", "details": {"tool": "get_customer_memories", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:22.765455", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:29:55.820850", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:17.054602", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 6}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:17.058566", "event_type": "agent_request", "details": {"request": "forget preferred contact"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:17.065220", "event_type": "memory_call", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:17.076679", "event_type": "tool_success", "details": {"tool": "customer_exists", "customer_id": "C001", "exists": true}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:17.129671", "event_type": "memory_delete", "details": {"tool": "forget_fact", "customer_id": "C001", "memory_key": "preferred_contact", "memory_update": 1}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:34.816727", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 11}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:34.821729", "event_type": "agent_request", "details": {"request": "show recent requests"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:49.275227", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 15}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:30:49.281652", "event_type": "agent_request", "details": {"request": "Show memory stats"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:01.697707", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 19}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:01.704073", "event_type": "agent_request", "details": {"request": "show token budget"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:14.642636", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:29.523131", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 2}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:29.528536", "event_type": "agent_request", "details": {"request": "cancel A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:29.534564", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:29.537550", "event_type": "tool_call", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:29.551190", "event_type": "tool_success", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:29.562708", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:29.567338", "event_type": "agent_response", "details": {"response": "Visit for A101 is scheduled for 2026-12-13.\n\nAre you sure you want to cancel it?"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:29.571445", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 22}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:31.682162", "event_type": "tool_call", "details": {"tool": "cancel_visit", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:31.691311", "event_type": "tool_failure", "details": {"tool": "cancel_visit", "appliance_id": "A101", "reason": "Already cancelled"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:31.693707", "event_type": "confirmation_executed", "details": {"action": "cancel_visit"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:31.703235", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:57.599617", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 26}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:57.605427", "event_type": "agent_request", "details": {"request": "check warranty A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:57.609154", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:57.611924", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:57.616435", "event_type": "tool_call", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:57.626940", "event_type": "tool_success", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:57.630233", "event_type": "react_observation", "details": {"result": "Warranty expires on 2027-06-30"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:31:57.634811", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 33}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:37.593981", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:47.026182", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 2}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:47.031400", "event_type": "agent_request", "details": {"request": "Cancel A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:47.037810", "event_type": "react_thought", "details": {"thought": "Need visit details before cancellation"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:47.042532", "event_type": "tool_call", "details": {"tool": "get_visit_details", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:47.055510", "event_type": "tool_failure", "details": {"tool": "get_visit_details", "appliance_id": "A101", "reason": "Visit not found"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:58.758445", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 5}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:58.763405", "event_type": "agent_request", "details": {"request": "Warranty A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:58.766912", "event_type": "react_thought", "details": {"thought": "Need warranty information"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:58.771216", "event_type": "react_action", "details": {"tool": "check_warranty", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:58.775434", "event_type": "tool_call", "details": {"tool": "check_warranty", "customer_id": "C002", "appliance_id": "A101"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:58.787681", "event_type": "tool_failure", "details": {"tool": "check_warranty", "error": "Appliance not found"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:58.790442", "event_type": "react_observation", "details": {"result": "Appliance not found"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:37:58.793036", "event_type": "short_term_memory_add", "details": {"current_size": 3, "estimated_tokens": 9}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:38:05.177728", "event_type": "short_term_memory_add", "details": {"current_size": 4, "estimated_tokens": 10}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:38:05.183401", "event_type": "agent_request", "details": {"request": "logout"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:46:41.513954", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:46:49.267995", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 1}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:46:49.271907", "event_type": "agent_request", "details": {"request": "logout"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:46:49.281129", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:46:56.434436", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 4}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:46:56.439900", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:46:56.445276", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "C001"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:49:37.785306", "event_type": "state_loaded", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:49:53.313794", "event_type": "short_term_memory_add", "details": {"current_size": 1, "estimated_tokens": 1}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:49:53.318817", "event_type": "agent_request", "details": {"request": "LOGOUT"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:49:53.332457", "event_type": "state_saved", "details": {}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:50:07.814336", "event_type": "short_term_memory_add", "details": {"current_size": 2, "estimated_tokens": 4}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:50:07.820621", "event_type": "agent_request", "details": {"request": "show bookings"}}
+{"project": "g116_spra", "timestamp": "2026-12-10T06:50:07.826043", "event_type": "tool_call", "details": {"tool": "get_future_booking", "customer_id": "SHOW BOOKINGS"}}
