@@ -1,74 +1,78 @@
-
-
-
-from agent import react_agent
-
-result = react_agent(
-    user_request="Check warranty and book technician",
-    customer_id="C0011",
-    appliance_id="A1011",
-    visit_date="2026-12-210"
-)
 from agent import (
-    react_agent
+    react_agent,
+    confirm_action
 )
 
-print(
-    react_agent(
-        "Check warranty",
-        appliance_id="A101"
+from validators.validations import (
+    validate_customer_login
+)
+while True:
+    customer_id = input(
+        "Customer ID: "
     )
-)
-print(
-    react_agent(
-        "Check warranty",
-        appliance_id="A101"
+    customer_id = (
+        customer_id.strip().upper()
     )
-)
 
-print(
-    react_agent(
-        "Check warranty",
-        appliance_id="A101"
+    phone_number = input(
+        "Phone Number: "
     )
-)
-print(
-    react_agent(
-        "Check warranty",
-        appliance_id="A101"
+
+    login = validate_customer_login(
+        customer_id,
+        phone_number
     )
-)
 
-print(
-    react_agent(
-        "Cancel visit",
-        visit_id="V001"
-    )
-)
+    if not login:
+        print(
+            "\nInvalid Customer ID or Phone Number."
+        )
 
-print(
-    react_agent(
-        "Show short memory"
-    )
-)
+    else:  
 
-print(
-    react_agent(
-        "memory stats"
-    )
-)
+        current_session = {
+            "customer_id": customer_id,
+            "phone_number": phone_number
+        }
 
-print(
-    react_agent(
+        print(
+            "\nLogin successful."
+        )
 
-        "What do you remember about me?",
-        "C002"
-    )
-)
-print(result)
+        while True:
 
-from agent import confirm_action
+            user_input = input("\nYou: ")
 
-result = confirm_action("yes")
+            if user_input.lower() == "exit":
+                break
 
-print(result)
+            response = react_agent(
+                user_request=user_input,
+                customer_id=customer_id
+            )
+
+            if (response == "LOGOUT"):
+
+                print(
+                    "\nLogged out successfully."
+                )
+                break
+
+            print(
+                "\nAgent:",
+                response
+            )
+
+            if "Would you like me to confirm" in response:
+
+                confirmation = input(
+                    "\nConfirm (yes/no): "
+                )
+
+                print(
+                    confirm_action(
+                        confirmation
+                    )
+                )
+
+exit()

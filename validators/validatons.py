@@ -201,3 +201,41 @@ def appliance_exists(appliance_id):
 
         if 'conn' in locals():
             conn.close()
+
+def validate_customer_login(
+        customer_id,
+        phone_number):
+
+    try:
+
+        conn = sqlite3.connect(
+            "g116_servicemate.db"
+        )
+
+        cursor = conn.cursor()
+
+        cursor.execute(
+            """
+            SELECT customer_id
+            FROM g116_spra_customers
+            WHERE customer_id = ?
+            AND phone = ?
+            """,
+            (
+                customer_id,
+                phone_number
+            )
+        )
+
+        result = cursor.fetchone()
+
+        return result is not None
+
+    except Exception:
+
+        return False
+
+    finally:
+
+        if 'conn' in locals():
+            conn.close()
