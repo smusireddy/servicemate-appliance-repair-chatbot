@@ -1,5 +1,7 @@
 # ServiceMate: AI-Powered Appliance Repair Agent
-ServiceMate is an AI-powered appliance repair service assistant that checks warranties, schedules technician visits, manages cancellations, and maintains customer memory using a ReAct-based conversational architecture.
+### AI-Powered Appliance Repair Agent with Warranty Checks, Technician Bookings, Memory, and ReAct Workflows
+
+ServiceMate is an intelligent conversational AI assistant that automates appliance-service interactions using local LLMs, structured reasoning, memory management, and tool calling.
 
 # About the Project
 
