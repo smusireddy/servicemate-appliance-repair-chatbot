@@ -3,7 +3,7 @@ ServiceMate is an AI-powered appliance repair service assistant that checks warr
 
 # **Installation Commands**
 
-** Create virtual environment**
+**Create virtual environment**
 
 python -m venv venv
 
