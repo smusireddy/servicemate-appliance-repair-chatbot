@@ -70,7 +70,7 @@ while True:
                 )
 
                 print(
-                    confirm_action(
+                    confirm_action(customer_id,
                         confirmation
                     )
                 )

@@ -4,7 +4,10 @@ from logger import log_event
 
 WINDOW_SIZE = 5
 MAX_TOKENS = 1500
-conversation_history = []
+
+# Customer-specific conversation history
+conversation_history = {}
+
 
 def estimate_tokens(text):
 
@@ -13,11 +16,19 @@ def estimate_tokens(text):
         len(str(text)) // 4
     )
 
-def get_token_usage():
+
+def get_token_usage(customer_id):
+
+    customer_history = (
+        conversation_history.get(
+            customer_id,
+            []
+        )
+    )
 
     total_tokens = 0
 
-    for turn in conversation_history:
+    for turn in customer_history:
 
         total_tokens += estimate_tokens(
             turn["message"]
@@ -25,25 +36,44 @@ def get_token_usage():
 
     return total_tokens
 
-def get_budget_status():
 
-    used = get_token_usage()
+def get_budget_status(customer_id):
+
+    used = get_token_usage(
+        customer_id
+    )
 
     return {
         "budget": MAX_TOKENS,
         "used": used,
-        "remaining":
-        max(
+        "remaining": max(
             0,
             MAX_TOKENS - used
         )
     }
 
-def add_turn(role, message):
+
+def add_turn(
+    customer_id,
+    role,
+    message
+):
 
     global conversation_history
 
-    conversation_history.append(
+    if customer_id not in conversation_history:
+
+        conversation_history[
+            customer_id
+        ] = []
+
+    customer_history = (
+        conversation_history[
+            customer_id
+        ]
+    )
+
+    customer_history.append(
         {
             "role": role,
             "message": message
@@ -53,15 +83,16 @@ def add_turn(role, message):
     #
     # Window-size enforcement
     #
-    while len(conversation_history) > WINDOW_SIZE:
+    while len(customer_history) > WINDOW_SIZE:
 
         forgotten_turn = (
-            conversation_history.pop(0)
+            customer_history.pop(0)
         )
 
         log_event(
             "short_term_memory_eviction",
             {
+                "customer_id": customer_id,
                 "reason": "window_limit",
                 "forgotten_role":
                 forgotten_turn["role"]
@@ -75,7 +106,7 @@ def add_turn(role, message):
 
         total_tokens = 0
 
-        for turn in conversation_history:
+        for turn in customer_history:
 
             total_tokens += (
                 estimate_tokens(
@@ -87,12 +118,13 @@ def add_turn(role, message):
             break
 
         forgotten_turn = (
-            conversation_history.pop(0)
+            customer_history.pop(0)
         )
 
         log_event(
             "token_budget_eviction",
             {
+                "customer_id": customer_id,
                 "reason": "token_limit",
                 "forgotten_role":
                 forgotten_turn["role"]
@@ -102,58 +134,87 @@ def add_turn(role, message):
     log_event(
         "short_term_memory_add",
         {
+            "customer_id": customer_id,
             "current_size":
-            len(conversation_history),
-
+            len(customer_history),
             "estimated_tokens":
             total_tokens
         }
     )
 
 
-def get_recent_context():
+def get_recent_context(customer_id):
     """
-    Returns all currently retained turns.
+    Returns retained turns
+    for the specified customer.
     """
 
-    return conversation_history
+    return conversation_history.get(
+        customer_id,
+        []
+    )
 
 
-def clear_short_term_memory():
+def clear_short_term_memory(customer_id):
     """
-    Clears conversation history.
+    Clears memory for a single customer.
     """
 
     global conversation_history
 
-    conversation_history = []
+    conversation_history.pop(
+        customer_id,
+        None
+    )
 
     log_event(
         "short_term_memory_clear",
-        {}
+        {
+            "customer_id": customer_id
+        }
     )
 
 
-def get_memory_statistics():
+def get_memory_statistics(customer_id):
     """
-    Returns basic statistics useful for the report.
+    Returns customer-specific
+    memory statistics.
     """
 
     return {
+        "customer_id": customer_id,
         "window_size": WINDOW_SIZE,
-        "stored_turns": len(conversation_history)
+        "stored_turns": len(
+            conversation_history.get(
+                customer_id,
+                []
+            )
+        ),
+        "token_usage":
+        get_token_usage(
+            customer_id
+        )
     }
 
 
-def print_memory():
+def print_memory(customer_id):
     """
     Helper method for testing.
     """
 
-    print("\n=== SHORT TERM MEMORY ===")
+    customer_history = (
+        conversation_history.get(
+            customer_id,
+            []
+        )
+    )
+
+    print(
+        f"\n=== SHORT TERM MEMORY ({customer_id}) ==="
+    )
 
     for idx, turn in enumerate(
-        conversation_history,
+        customer_history,
         start=1
     ):
 
@@ -163,4 +224,6 @@ def print_memory():
             f"{turn['message']}"
         )
 
-    print("=========================\n")
+    print(
+        "=====================================\n"
+    )

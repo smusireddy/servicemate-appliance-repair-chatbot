@@ -1,0 +1,8 @@
+{
+    "pending_action": "book_visit",
+    "pending_data": {
+        "customer_id": "C005",
+        "appliance_id": "A108",
+        "visit_date": "2026-12-20"
+    }
+}

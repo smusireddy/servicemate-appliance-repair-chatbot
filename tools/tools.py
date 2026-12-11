@@ -72,6 +72,7 @@ def book_visit(customer_id, appliance_id, visit_date):
             "visit_date": visit_date
         }
     )
+  
     try:
         errors = []
         if not customer_exists(customer_id):
@@ -170,13 +171,13 @@ def book_visit(customer_id, appliance_id, visit_date):
         if 'conn' in locals():
             conn.close()
 
-def cancel_visit(customer_id,appliance_id):
+def cancel_visit(customer_id,visit_id):
     log_event(
         "tool_call",
         {
             "tool": "cancel_visit",
             "customer_id":customer_id,
-            "appliance_id": appliance_id
+            "visit_id": visit_id
         }
     )
 
@@ -189,10 +190,10 @@ def cancel_visit(customer_id,appliance_id):
             """
             SELECT status
             FROM g116_spra_visits
-            WHERE appliance_id = ?
+            WHERE visit_id = ?
             AND customer_id = ?
             """,
-            (appliance_id,customer_id,)
+            (visit_id,customer_id,)
         )
 
         result = cursor.fetchone()
@@ -204,7 +205,7 @@ def cancel_visit(customer_id,appliance_id):
                 {
                     "tool": "cancel_visit",
                     "customer_id":customer_id,
-                    "appliance_id": appliance_id,
+                    "visit_id": visit_id,
                     "reason": "Visit not found"
                 }
             )
@@ -219,7 +220,7 @@ def cancel_visit(customer_id,appliance_id):
                 {
                     "tool": "cancel_visit",
                     "customer_id": customer_id,
-                    "appliance_id": appliance_id,
+                    "visit_id": visit_id,
                     "reason": "Already cancelled"
                 }
             )
@@ -229,10 +230,10 @@ def cancel_visit(customer_id,appliance_id):
             """
             UPDATE g116_spra_visits
             SET status = 'Cancelled'
-            WHERE appliance_id = ?
+            WHERE visit_id = ?
             AND customer_id = ?
             """,
-            (appliance_id,customer_id,)
+            (visit_id,customer_id,)
         )
 
         conn.commit()
@@ -242,11 +243,11 @@ def cancel_visit(customer_id,appliance_id):
             "tool_success",
             {
                 "tool": "cancel_visit",
-                "appliance_id": appliance_id,
+                "visit_id": visit_id,
                 "status": "Cancelled"
             }
         )
-        return f"Visit  for {appliance_id} cancelled successfully"
+        return f"Visit  {visit_id} cancelled successfully"
     except Exception as e:
             log_event(
                 "tool_failure",
@@ -261,13 +262,13 @@ def cancel_visit(customer_id,appliance_id):
             conn.close()
 
 
-def get_visit_details(customer_id, appliance_id):
+def get_visit_details(customer_id, visit_id):
 
     log_event(
         "tool_call",
         {
             "tool": "get_visit_details",
-            "appliance_id": appliance_id
+            "visit_id": visit_id
         }
     )
 
@@ -283,10 +284,10 @@ def get_visit_details(customer_id, appliance_id):
                    visit_date,
                    status
             FROM g116_spra_visits
-            WHERE appliance_id = ?
+            WHERE visit_id = ?
             AND customer_id = ?
             """,
-            (appliance_id,customer_id,)
+            (visit_id,customer_id,)
         )
 
         result = cursor.fetchone()
@@ -297,7 +298,7 @@ def get_visit_details(customer_id, appliance_id):
                 "tool_failure",
                 {
                     "tool": "get_visit_details",
-                    "appliance_id": appliance_id,
+                    "visit_id": visit_id,
                     "reason": "Visit not found"
                 }
             )
@@ -316,7 +317,7 @@ def get_visit_details(customer_id, appliance_id):
             "tool_success",
             {
                 "tool": "get_visit_details",
-                "appliance_id": appliance_id
+                "visit_id": visit_id
             }
         )
 
@@ -328,7 +329,7 @@ def get_visit_details(customer_id, appliance_id):
             "tool_failure",
             {
                 "tool": "get_visit_details",
-                "appliance_id": appliance_id,
+                "visit_id": visit_id,
                 "error": str(e)
             }
         )
@@ -370,7 +371,7 @@ def get_future_booking(customer_id):
             FROM g116_spra_visits
             WHERE customer_id = ?
               AND date(visit_date) >= date('now')
-              AND status != 'CANCELLED'
+              AND status != 'Cancelled'
             ORDER BY visit_date
             """,
             (customer_id,)
@@ -439,7 +440,7 @@ def future_booking_exists(
         WHERE customer_id = ?
           AND appliance_id = ?
           AND date(visit_date) >= date('now')
-          AND status != 'CANCELLED'
+          AND status != 'Cancelled'
         """,
         (
             customer_id,
@@ -452,3 +453,52 @@ def future_booking_exists(
     conn.close()
 
     return result is not None
+
+
+retry_counter = 0
+
+
+def simulate_backend_failure():
+
+    global retry_counter
+
+    retry_counter += 1
+
+    print(
+        f"ATTEMPT: {retry_counter}"
+    )
+
+    if retry_counter < 3:
+
+        raise Exception(
+            "Simulated database failure"
+        )
+
+    retry_counter = 0
+
+    return (
+        "Backend recovered successfully"
+    )
+def get_all_customers():
+
+    conn = sqlite3.connect(
+            "g116_servicemate.db"
+        )
+
+    cursor = conn.cursor()
+
+    cursor.execute(
+            """
+            SELECT
+                customer_id,
+                name
+            FROM g116_spra_customers
+            ORDER BY customer_id
+            """
+        )
+    customers = cursor.fetchall()
+
+
+    conn.close()
+
+    return customers

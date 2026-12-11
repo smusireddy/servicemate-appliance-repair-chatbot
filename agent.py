@@ -1,4 +1,5 @@
 import re
+from llms.llm_parser import parse_request
 from logger import log_event
 import json
 import os
@@ -22,10 +23,12 @@ from memory.short_term_memory import (
     add_turn,
     get_recent_context,
     get_memory_statistics,
-    get_budget_status
+    get_budget_status,
+    clear_short_term_memory
 )
-
-
+from validators.retry_handler import (
+    retry_operation
+)
 
 BASE_DIR = os.path.dirname(
     os.path.abspath(__file__)
@@ -43,12 +46,54 @@ conversation_state = {
     "pending_data": None
 }
 
+def get_intent_data(
+    user_request,
+    visit_id=None,
+    appliance_id=None,
+    visit_date=None
+):
+
+    parsed_request = parse_request(
+        user_request
+    )
+
+    log_event(
+        "llm_parse",
+        parsed_request
+    )
+
+    intent = parsed_request.get(
+        "intent",
+        "unknown"
+    )
+
+    if not appliance_id:
+        appliance_id = parsed_request.get(
+            "appliance_id"
+        )
+
+    if not visit_date:
+        visit_date = parsed_request.get(
+            "visit_date"
+        )
+    if not visit_id:
+        visit_id = parsed_request.get(
+            "visit_id"
+        )
+    return (
+        intent,
+        visit_id,
+        appliance_id,
+        visit_date,
+        parsed_request
+    )
 
 def react_agent(
     user_request,
     customer_id=None,
     appliance_id=None,
-    visit_date=None
+    visit_date=None,
+    visit_id=None
 ):
     """
     Simple ReAct loop implementation.
@@ -57,9 +102,19 @@ def react_agent(
     """
 
     try:
-        
         request = user_request.lower()
-        
+        (
+            intent,
+            visit_id,
+            appliance_id,
+            visit_date,
+            parsed_request
+        ) = get_intent_data(
+            user_request,
+            visit_id,
+            appliance_id,
+            visit_date
+        )
         if (
             conversation_state["pending_action"]
             and request in [
@@ -68,10 +123,19 @@ def react_agent(
                 "confirm"
             ]
         ):
-            return confirm_action(
+            return confirm_action(customer_id,
                 user_request
             )
+        if (
+            conversation_state["pending_action"]
+            and request in [
+                "no",
+                "n"
+            ]
+        ):
+            return reject_action()
         add_turn(
+            customer_id,
             "user",
             user_request
         )
@@ -81,23 +145,11 @@ def react_agent(
                 "request": user_request
             }
         )
-
-        if not appliance_id:
-            appliance_id = extract_appliance_id(
-                user_request
-            )
-
-        if not visit_date:
-            visit_date = extract_visit_date(
-                user_request
-            )
-
-            
-
+        
         # ----------------------------------
         # Warranty Check
         # ----------------------------------
-        if "warranty" in request and "book" not in request:
+        if (intent == "check_warranty"):
 
             thought = "Need warranty information"
             
@@ -115,11 +167,17 @@ def react_agent(
                     "appliance_id": appliance_id
                 }
             )
-
-            result = check_warranty(
-                customer_id,
-                appliance_id
-            )
+            if not appliance_id:
+                return (
+                    "Please provide an appliance ID "                        
+                )
+            result = retry_operation(
+                    check_warranty,
+                    3,
+                    1,
+                    customer_id,
+                    appliance_id
+                )
 
             log_event(
                 "react_observation",
@@ -129,6 +187,7 @@ def react_agent(
             )
 
             add_turn(
+                customer_id,
                 "assistant",
                 result
             )
@@ -137,7 +196,7 @@ def react_agent(
         # ----------------------------------
         # Warranty + Booking
         # ----------------------------------
-        elif "warranty" in request and "book" in request:
+        elif (intent == "book_visit"):
 
             thought = (
                 "Need warranty status before booking"
@@ -149,8 +208,20 @@ def react_agent(
                     "thought": thought
                 }
             )
+            if not appliance_id:
+                return (
+                    "Please provide an appliance ID "
+                )
 
-            warranty_result = check_warranty(
+            if not visit_date:
+                return (
+                    "Please provide a visit date "
+                    "(YYYY-MM-DD)."
+                )
+            warranty_result = retry_operation(
+                check_warranty,
+                3,
+                1,
                 customer_id,
                 appliance_id
             )
@@ -201,6 +272,7 @@ def react_agent(
                 }
             )
             add_turn(
+                customer_id,
                 "assistant",
                 response
             )
@@ -209,15 +281,11 @@ def react_agent(
         # ----------------------------------
         # Cancellation Request
         # ----------------------------------
-        elif (
-                "show bookings" in request
-                or "my bookings" in request
-                or "upcoming bookings" in request
-            ):
+        elif (intent == "show_bookings"):
                 return get_future_booking(
                     customer_id
                 )
-        elif "cancel" in request:
+        elif (intent == "cancel_visit"):
 
             thought = (
                 "Need visit details before cancellation"
@@ -229,10 +297,13 @@ def react_agent(
                     "thought": thought
                 }
             )
-
+            if not visit_id:
+                return (
+                    "Please provide an Visit ID "
+                )
             visit = get_visit_details(
                 customer_id,
-                appliance_id
+                visit_id
             )
 
             if not visit:
@@ -243,11 +314,11 @@ def react_agent(
             )
             
             conversation_state["pending_data"] = {
-                "appliance_id": appliance_id
+                "visit_id": visit_id
             }
             save_conversation_state()
             response = (
-                f"Visit for {appliance_id} is scheduled for "
+                f"Visit {visit_id} is scheduled for "
                 f"{visit['visit_date']}.\n\n"
                 "Are you sure you want to cancel it?"
             )
@@ -259,6 +330,7 @@ def react_agent(
                 }
             )
             add_turn(
+                customer_id,
                 "assistant",
                 response
             )
@@ -267,28 +339,36 @@ def react_agent(
         # Remember Fact
         # ----------------------------------
 
-        elif ("remember" in request or "save" in request) and "sms" in request in request:
+        elif (intent == "remember_sms"):
             result = remember_fact(
                 customer_id,
                 "preferred_contact",
                 "SMS"
             )
-
+            add_turn(
+                customer_id,
+                "assistant",
+                result
+            )
             return result
-        elif ("remember" in request or "save" in request) and "email" in request in request:
+        elif (intent == "remember_email"):
     
             result = remember_fact(
                 customer_id,
                 "preferred_contact",
                 "EMAIL"
             )
-
+            add_turn(
+                customer_id,
+                "assistant",
+                result
+            )
             return result
         # ----------------------------------
         # Retrieve Fact
         # ----------------------------------
 
-        elif "show preferred contact" in request:
+        elif (intent == "show_preferred_contact"):
 
             result = retrieve_fact(
                 customer_id,
@@ -306,25 +386,23 @@ def react_agent(
         # Forget Fact
         # ----------------------------------
 
-        elif ("forget preferred contact" in request
-            or "clear preferred contact" in request
-            or "remove contact preference" in request):
+        elif (intent == "forget_preferred_contact"):
 
             return forget_fact(
                 customer_id,
                 "preferred_contact"
             )
-        elif "show recent requests" in request:
+        elif (intent == "show_recent_requests"):
 
             return str(
-                get_recent_context()
+                get_recent_context(customer_id)
             )
-        elif "memory stats" in request:
+        elif (intent == "memory_stats"):
 
             return str(
-                get_memory_statistics()
+                get_memory_statistics(customer_id)
             )
-        elif "what do you remember about me" in request:
+        elif (intent == "memory_query"):
 
             memories = get_customer_memories(
                 customer_id
@@ -338,29 +416,60 @@ def react_agent(
                 )
 
             return str(memories)
-        elif "token budget" in request:
+        elif (intent == "token_budget"):
 
             return str(
-                get_budget_status()
+                get_budget_status(customer_id)
             )
-        elif request == "logout":
-
+        elif (intent == "logout"):
+            clear_short_term_memory(
+                    customer_id
+                )
             conversation_state["pending_action"] = None
             conversation_state["pending_data"] = None
 
             save_conversation_state()
 
             return "LOGOUT"
+        elif "test retry" in request:
+
+            from tools.tools import (
+                simulate_backend_failure
+            )
+
+            result = retry_operation(
+                simulate_backend_failure,
+                3,
+                1
+            )
+
+            return result
         # ----------------------------------
         # Unsupported Request
         # ----------------------------------
         else:
 
-            return (
-                "I can help with warranty checks, "
-                "technician bookings and "
-                "visit cancellations."
-            )
+            return ("""
+                🤖 I couldn't understand that request.
+
+                Here are some things you can try:
+
+                🔹 Check warranty on A234
+
+                🔹 Book service for A234 on 2026-12-20
+
+                🔹 Show bookings
+
+                🔹 Cancel visit 12345678
+
+                🔹 Remember contact SMS
+
+                💡 You can also ask:
+                • Show preferred contact
+                • What do you remember about me
+                • Show recent requests
+                • Memory stats
+                """ )
 
     except Exception as e:
 
@@ -374,7 +483,7 @@ def react_agent(
         return "Unable to process request."
 
 
-def confirm_action(user_confirmation):
+def confirm_action(customer_id,user_confirmation):
     user_confirmation = (
         user_confirmation.strip().lower()
     )
@@ -404,7 +513,10 @@ def confirm_action(user_confirmation):
         # Booking confirmation
         if pending_action == "book_visit":
 
-            result = book_visit(
+            result = retry_operation(
+                book_visit,
+                3,
+                1,
                 pending_data["customer_id"],
                 pending_data["appliance_id"],
                 pending_data["visit_date"]
@@ -413,8 +525,12 @@ def confirm_action(user_confirmation):
         # Cancellation confirmation
         elif pending_action == "cancel_visit":
 
-            result = cancel_visit(
-                pending_data["appliance_id"]
+            result = retry_operation(
+                cancel_visit,
+                3,
+                1,
+                customer_id,
+                pending_data["visit_id"]
             )
 
         else:
@@ -433,6 +549,11 @@ def confirm_action(user_confirmation):
         conversation_state["pending_action"] = None
         conversation_state["pending_data"] = None
         save_conversation_state()
+        add_turn(
+            customer_id,
+            "assistant",
+            result
+        )
         return result
 
     except Exception as e:
@@ -463,36 +584,6 @@ def reject_action():
     )
 
     return "Action cancelled."
-
-def save_conversation_state1():
-
-    try:
-
-        with open(
-                STATE_FILE,
-                "w",
-                encoding="utf-8"
-        ) as file:
-
-            json.dump(
-                conversation_state,
-                file,
-                indent=4
-            )
-
-        log_event(
-            "state_saved",
-            {}
-        )
-
-    except Exception as e:
-
-        log_event(
-            "state_save_failure",
-            {
-                "error": str(e)
-            }
-        )
 
 def save_conversation_state():
 
